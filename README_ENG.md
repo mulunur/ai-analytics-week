@@ -7,7 +7,7 @@ Formulas and rounding rules are provided in the "Calculation Rules" section of t
 ## How to Complete the Task
 
 1. Open [homework_template.ipynb](homework_template.ipynb). If necessary, install dependencies using the command: `python -m pip install -r requirements.txt`.
-2. Fill in the `solve` section. The notebook loads `users.csv` and `protocols.csv`. Use CUPED, calculate the B − A effect, and construct a two-sided 95% Welch confidence interval. For complaints, calculate the upper one-sided 95% bound in percentage points. Then, calculate the total sample size for the next test and make a decision on whether to launch it.
+2. Fill in the `solve` section. The notebook loads `users.csv` and `protocols.csv`. Use CUPED, calculate the B − A effect, and construct a two-sided 95% Welch confidence interval. For complaints, calculate the upper one-sided 95% bound in percentage points. Then, calculate the total sample size for the next test and make a decision on whether to launch the change.
 3. Run the validation on a separate public example from the `example/` directory. The last cell will generate `answers.csv` and verify its format. You can also check the format of the final file using the command: `python check_format.py answers.csv`.
 4. Push `answers.csv` to the root of your repository and click "Check" in the Contest. This CSV file will be used for evaluation.
 
