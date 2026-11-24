@@ -23,7 +23,7 @@ You do not need to resubmit the methodology from Task A. You can use it as a sou
 ## What Needs to Be Done
 
 1. Open `agent_context.md` and fill in the six sections. Remove all `[ЗАПОЛНИТЕ]` markers.
-2. Open `agent_homework.ipynb`. In the connection cell, specify `BASE_URL` and `MODEL`, then enter the API key in a hidden way.
+2. Open `agent_homework.ipynb`. In the connection cell, set `BASE_URL` and `MODEL`, then enter your API key when prompted. Your input is hidden.
 3. Run the entire notebook. It will pass the context and data for the five cases to the model, check the answer format, and create `answers.csv`.
 4. Push the created `answers.csv` to the root of your repository and click "Check" in the Contest.
 
@@ -31,7 +31,7 @@ In `agent_context.md`, describe the agent's general workflow: how it identifies 
 
 ## What Is Being Evaluated
 
-The evaluation is based on `answers.csv` with a header according to the template and one row for each of the five `case_id`. You can get up to 20 points per case.
+Submit `answers.csv` with the template header and one row per case ID from `case_01` to `case_05`. Each case is worth up to 20 points.
 
 | Check | Points per Case |
 |---|---|
